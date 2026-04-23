@@ -1,0 +1,92 @@
+html {
+	cursor: url("https://file.garden/Z_3yi196v1JJTjAw/Shane%20Hollander%20Assets/ShaneHollanderCursor.png"), default;
+}
+
+body {
+    font-family: "Indie Flower", cursive;
+    overflow-x: hidden;
+    
+    /* Background */
+    background-image: url('https://file.garden/Z_3yi196v1JJTjAw/Shane%20Hollander%20Assets/Background.png');
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+}
+
+img {
+    height: 160px;
+    width: auto;
+}
+
+.awesomeimages {
+    z-index: 3;
+    position: relative;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: space-between;
+    align-items: center;
+}
+
+
+.content-tab {
+    background-color: black;
+    color: white;
+    z-index: 1;
+    text-align: center;
+    width: 620px;
+
+    /* Border */
+	border-style: solid;
+	border-width: 2px;
+	border-color: white;
+	border-radius: 0px;
+}
+
+.content {
+    background-color: black;
+    color: white;
+    z-index: 1;
+    text-align: center;
+    width: 620px;
+    height: 580px;
+
+    /* Border */
+	border-style: solid;
+	border-width: 2px;
+	border-color: white;
+	border-radius: 0px;
+}
+
+.content-windows {
+    background-color: #112a6b;
+    color: white;
+    z-index: 2;
+    text-align: center;
+    width: 230px;
+    position: relative;
+    text-align: left;
+
+    /* Border */
+	border-style: solid;
+	border-width: 2px;
+	border-color: #2f62e3;
+	border-radius: 0px;
+}
+
+.contentoutside-windows {
+    background-color: black;
+    color: white;
+    z-index: 1;
+    text-align: center;
+    position: relative;
+
+    /* Border */
+	border-style: solid;
+	border-width: 2px;
+	border-color: white;
+	border-radius: 0px;
+}
